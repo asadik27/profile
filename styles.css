@@ -1,6 +1,6 @@
 :root {
-    --bg: #07090d;
-    --panel: #0d1118;
+    --bg: #41204d;
+    --panel: rgb(144, 36, 172);
     --line: rgba(255, 255, 255, .1);
     --text: #f4f7fb;
     --muted: #8d98a9;
@@ -26,7 +26,7 @@ body {
 }
 
 body:has(.dark) {
-    background: #07090d
+    background: #1c101d
 }
 
 .section {
@@ -165,7 +165,7 @@ footer a {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background: #07090d;
+    background: #140f1f;
     color: #fff;
     overflow: hidden
 }
@@ -213,7 +213,7 @@ footer a {
 
 .btn-primary {
     background: #edf5ff;
-    color: #08101a
+    color: #1e162e;
 }
 
 .btn-primary:hover {
@@ -244,7 +244,7 @@ footer a {
     inset: 0;
     background: linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px);
     background-size: 90px 90px;
-    mask-image: linear-gradient(to bottom, transparent, black 35%, black 70%, transparent)
+    mask-image: linear-gradient(to bottom, transparent, #1e162e 35%, #1e162e 70%, transparent)
 }
 
 .hero-note {
@@ -412,7 +412,7 @@ footer a {
     position: absolute;
     padding: 8px 11px;
     border: 1px solid #ffffff1f;
-    background: #ffffff09;
+    background: #1e162e;
     border-radius: 9px;
     font-size: 9px;
     letter-spacing: .14em;
@@ -442,7 +442,7 @@ footer a {
 .stage-lines {
     position: absolute;
     inset: 0;
-    background: linear-gradient(28deg, transparent 47%, #78b7ff22 48%, transparent 49%), linear-gradient(-28deg, transparent 50%, #78b7ff22 51%, transparent 52%)
+    background: linear-gradient(28deg, transparent 47%, #1e162e 48%, transparent 49%), linear-gradient(-28deg, transparent 50%, #78b7ff22 51%, transparent 52%)
 }
 
 .service-copy {
@@ -550,7 +550,7 @@ footer a {
 }
 
 .chat {
-    background: #080c12;
+    background: #1e162e;
     color: #fff;
     border: 1px solid #1b2530;
     border-radius: 24px;
@@ -646,7 +646,7 @@ footer a {
 }
 
 .quick button {
-    background: #0f151e;
+    background: #1e162e;
     border: 1px solid var(--line);
     color: #93a2b7;
     padding: 8px 10px;
@@ -709,7 +709,7 @@ footer a {
     height: 29px;
     border-radius: 50%;
     border: 1px solid #314052;
-    background: #0b1017;
+    background: #1e162e;
     color: #83b9ff;
     font-size: 9px;
     margin-bottom: 25px;
@@ -772,7 +772,7 @@ footer a {
 }
 
 .tech-item:hover {
-    background: #ffffff08;
+    background: #1e162e;
     transform: translateY(-4px);
     color: #fff
 }
@@ -844,7 +844,7 @@ footer a {
 }
 
 .inquiry {
-    background: #0d121a;
+    background: #1e162e;
     border: 1px solid var(--line);
     border-radius: 23px;
     padding: 28px
@@ -907,7 +907,7 @@ footer a {
     width: 100%;
     margin-bottom: 9px;
     border: 1px solid var(--line);
-    background: #0a0f15;
+    background: #1e162e;
     color: #fff;
     border-radius: 11px;
     padding: 14px;
@@ -930,7 +930,7 @@ footer a {
 }
 
 footer {
-    background: #05070a;
+    background: #1e162e;
     color: #fff;
     padding: 65px 0 25px
 }
@@ -1020,7 +1020,6 @@ footer {
 }
 
 @media(min-width:900px) {
-
     .cursor-dot,
     .cursor-ring {
         display: block
@@ -1028,16 +1027,13 @@ footer {
 }
 
 @media(max-width:900px) {
-
     .desktop-nav,
     .nav-cta {
         display: none
     }
-
     .menu-btn {
         display: block
     }
-
     .menu-btn i {
         display: block;
         width: 24px;
@@ -1045,12 +1041,11 @@ footer {
         background: #fff;
         margin: 7px
     }
-
     .mobile-menu {
         position: fixed;
         inset: 0;
         z-index: 90;
-        background: #07090d;
+        background: #1e162e;
         color: #fff;
         display: flex;
         flex-direction: column;
@@ -1060,17 +1055,14 @@ footer {
         transform: translateY(-100%);
         transition: .5s
     }
-
     .mobile-menu.open {
         transform: none
     }
-
     .mobile-menu a {
         font: 600 34px "Space Grotesk";
         color: #fff;
         text-decoration: none
     }
-
     .close-menu {
         position: absolute;
         top: 22px;
@@ -1080,7 +1072,6 @@ footer {
         color: #fff;
         font-size: 35px
     }
-
     .problem-grid,
     .service-layout,
     .ai-wrap,
@@ -1088,53 +1079,41 @@ footer {
     .contact-grid {
         grid-template-columns: 1fr
     }
-
     .section-head.split {
         grid-template-columns: 1fr;
         gap: 15px
     }
-
     .service-stage {
         min-height: 440px
     }
-
     .timeline {
         grid-template-columns: 1fr 1fr;
         gap: 25px
     }
-
     .timeline:before {
         display: none
     }
-
     .tech-grid {
         grid-template-columns: repeat(2, 1fr)
     }
-
     .growth-flow {
         grid-template-columns: 1fr 1fr
     }
-
     .growth-node:after {
         display: none
     }
-
     .footer-inner {
         grid-template-columns: 1fr 1fr
     }
-
     .footer-inner>div:last-child {
         justify-self: start
     }
-
     .ai-wrap {
         gap: 50px
     }
-
     .about-text {
         padding-top: 0
     }
-
     .contact-grid {
         gap: 55px
     }
@@ -1144,100 +1123,76 @@ footer {
     .container {
         width: min(100% - 32px, var(--max))
     }
-
     .section {
         padding: 90px 0
     }
-
     .nav {
         padding: 0 18px
     }
-
     .hero h1 {
         font-size: 48px
     }
-
     .hero p {
         font-size: 15px
     }
-
     .hero-actions {
         flex-direction: column;
         align-items: stretch
     }
-
     .btn {
         width: 100%
     }
-
     .problem-grid {
         grid-template-columns: 1fr
     }
-
     .problem-card {
         min-height: 270px
     }
-
     .problem-card h3 {
         margin-top: 45px
     }
-
     .service {
         grid-template-columns: 35px 1fr 20px
     }
-
     .service b {
         font-size: 16px
     }
-
     .service-stage {
         min-height: 420px
     }
-
     .stage-node {
         font-size: 8px
     }
-
     .work-empty {
         padding: 55px 25px
     }
-
     .chat {
         width: 100%
     }
-
     .messages {
         height: 270px
     }
-
     .timeline {
         grid-template-columns: 1fr
     }
-
     .tech-grid {
         grid-template-columns: 1fr 1fr
     }
-
     .growth-flow {
         grid-template-columns: 1fr
     }
-
     .growth-node {
         padding: 20px
     }
-
     .footer-inner {
         grid-template-columns: 1fr
     }
-
     .footer-inner>div:last-child {
         justify-self: start
     }
-
     .section-head h2 {
         font-size: 44px
     }
-
     .contact h2 {
         font-size: 47px
     }
@@ -1247,11 +1202,9 @@ footer {
     html {
         scroll-behavior: auto
     }
-
     .reveal {
         transition: none
     }
-
     .cursor-dot,
     .cursor-ring {
         display: none !important
